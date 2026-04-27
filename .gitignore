@@ -1,0 +1,11 @@
+input/
+output/
+delivery/
+*.zip
+*.csv
+__pycache__/
+.DS_Store
+.venv/
+*.pyc
+.python-version
+.vscode

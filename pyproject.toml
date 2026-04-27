@@ -1,0 +1,9 @@
+[project]
+name = "snow-phase-1-converter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "superannotate>=4.5.2",
+]
